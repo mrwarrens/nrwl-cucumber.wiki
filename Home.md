@@ -1,0 +1,1 @@
+This is an example of a nrwl workspace using Cucumber & Protractor.  By default nrwl executes e2e tests with Jasmin & Protractor.
